@@ -6,7 +6,7 @@ date: "Spring 2026 - Big Data Systems"
 
 GitHub repository: <https://github.com/FlyDragonW/BDA_final_2026>
 
-Live demo: <https://raw.githack.com/FlyDragonW/BDA_final_2026/main/docs/index.html>
+Live demo: <https://flydragonw.github.io/BDA_final_2026/>
 
 \newpage
 
@@ -272,17 +272,17 @@ ClickHouse marts.
 
 # 7. Deployment
 
-The static dashboard in `docs/` is deployed through RawGitHack, which serves the
-public GitHub repository without requiring a running server. The live URL is:
+The static dashboard in `docs/` is deployed through GitHub Pages. The live URL
+is:
 
-<https://raw.githack.com/FlyDragonW/BDA_final_2026/main/docs/index.html>
+<https://flydragonw.github.io/BDA_final_2026/>
 
 The deployed version is intentionally a static dashboard backed by a generated
 JSON payload. That makes it reliable for grading and demonstrates the delivery
 surface without requiring a hosted Ethereum node or a running Streamlit server.
 
-The same `docs/` directory can also be published through GitHub Pages if Pages is
-enabled in the repository settings.
+If Pages needs to be reconfigured, the same `docs/` directory can be published
+from the `gh-pages` branch or from the `docs/` directory on `main`.
 
 # 8. References
 

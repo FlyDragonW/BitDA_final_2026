@@ -107,15 +107,14 @@ production design in the report scales the same logical pipeline with:
 
 ## Deployment
 
-The static dashboard is deployable as plain files. The immediate live demo uses
-RawGitHack to serve the public GitHub repository:
+The static dashboard is deployed with GitHub Pages from the `docs/` directory:
 
 ```text
-https://raw.githack.com/FlyDragonW/BDA_final_2026/main/docs/index.html
+https://flydragonw.github.io/BDA_final_2026/
 ```
 
-GitHub Pages can also serve the same `docs/` directory if repository Pages is
-enabled in GitHub settings.
+If GitHub Pages needs to be reconfigured, set the source to the `gh-pages` branch
+or the `docs/` directory on `main`.
 
 ## Report
 
