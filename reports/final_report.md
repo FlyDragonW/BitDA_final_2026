@@ -6,7 +6,7 @@ date: "Spring 2026 - Big Data Systems"
 
 GitHub repository: <https://github.com/FlyDragonW/BitDA_final_2026>
 
-Live demo: <https://flydragonw.github.io/BitDA_final_2026/>
+Live demo: <https://raw.githack.com/FlyDragonW/BitDA_final_2026/main/docs/index.html>
 
 \newpage
 
@@ -272,15 +272,17 @@ ClickHouse marts.
 
 # 7. Deployment
 
-The repository includes a GitHub Actions workflow at
-`.github/workflows/pages.yml` that deploys the static dashboard in `docs/` to
-GitHub Pages. The expected live URL is:
+The static dashboard in `docs/` is deployed through RawGitHack, which serves the
+public GitHub repository without requiring a running server. The live URL is:
 
-<https://flydragonw.github.io/BitDA_final_2026/>
+<https://raw.githack.com/FlyDragonW/BitDA_final_2026/main/docs/index.html>
 
 The deployed version is intentionally a static dashboard backed by a generated
 JSON payload. That makes it reliable for grading and demonstrates the delivery
 surface without requiring a hosted Ethereum node or a running Streamlit server.
+
+The same `docs/` directory can also be published through GitHub Pages if Pages is
+enabled in the repository settings.
 
 # 8. References
 

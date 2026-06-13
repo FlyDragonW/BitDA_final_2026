@@ -53,7 +53,7 @@ Preview the static dashboard locally:
 python -m http.server 8080 -d docs
 ```
 
-Then open `http://127.0.0.1:8080/`, or deploy `docs/` with GitHub Pages.
+Then open `http://127.0.0.1:8080/`.
 
 ## Ingest From a Self-Hosted Node
 
@@ -107,15 +107,15 @@ production design in the report scales the same logical pipeline with:
 
 ## Deployment
 
-The repo includes `.github/workflows/pages.yml`, which publishes the static
-dashboard in `docs/` to GitHub Pages. For this repository, the expected URL is:
+The static dashboard is deployable as plain files. The immediate live demo uses
+RawGitHack to serve the public GitHub repository:
 
 ```text
-https://flydragonw.github.io/BitDA_final_2026/
+https://raw.githack.com/FlyDragonW/BitDA_final_2026/main/docs/index.html
 ```
 
-GitHub Pages may need to be enabled for the repository with source set to
-GitHub Actions if it is not enabled automatically on first push.
+GitHub Pages can also serve the same `docs/` directory if repository Pages is
+enabled in GitHub settings.
 
 ## Report
 
