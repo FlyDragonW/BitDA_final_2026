@@ -1,0 +1,1021 @@
+{
+  "summary": {
+    "transactions": 13833,
+    "blocks": 240,
+    "active_senders": 755,
+    "active_receivers": 758,
+    "volume_eth": 412848.589,
+    "avg_gas_price_gwei": 21.02,
+    "watchlist_transactions": 4082,
+    "watchlist_volume_eth": 230619.693,
+    "counterparties": 749
+  },
+  "daily_flow": [
+    {
+      "block_date": "2026-05-01T00:00:00.000",
+      "watched_segment": "dex",
+      "tx_count": 292,
+      "volume_eth": 19794.8119,
+      "whale_tx_count": 16.0,
+      "avg_gas_price_gwei": 20.433
+    },
+    {
+      "block_date": "2026-05-01T00:00:00.000",
+      "watched_segment": "external",
+      "tx_count": 1959,
+      "volume_eth": 35628.8901,
+      "whale_tx_count": 57.0,
+      "avg_gas_price_gwei": 20.734
+    },
+    {
+      "block_date": "2026-05-01T00:00:00.000",
+      "watched_segment": "nft",
+      "tx_count": 163,
+      "volume_eth": 10269.1358,
+      "whale_tx_count": 7.0,
+      "avg_gas_price_gwei": 21.23
+    },
+    {
+      "block_date": "2026-05-01T00:00:00.000",
+      "watched_segment": "stablecoin",
+      "tx_count": 349,
+      "volume_eth": 18774.2623,
+      "whale_tx_count": 11.0,
+      "avg_gas_price_gwei": 21.368
+    },
+    {
+      "block_date": "2026-05-02T00:00:00.000",
+      "watched_segment": "dex",
+      "tx_count": 319,
+      "volume_eth": 16078.4828,
+      "whale_tx_count": 9.0,
+      "avg_gas_price_gwei": 20.5
+    },
+    {
+      "block_date": "2026-05-02T00:00:00.000",
+      "watched_segment": "external",
+      "tx_count": 1868,
+      "volume_eth": 40119.2619,
+      "whale_tx_count": 71.0,
+      "avg_gas_price_gwei": 21.264
+    },
+    {
+      "block_date": "2026-05-02T00:00:00.000",
+      "watched_segment": "nft",
+      "tx_count": 151,
+      "volume_eth": 7426.1326,
+      "whale_tx_count": 4.0,
+      "avg_gas_price_gwei": 21.014
+    },
+    {
+      "block_date": "2026-05-02T00:00:00.000",
+      "watched_segment": "stablecoin",
+      "tx_count": 291,
+      "volume_eth": 18218.6123,
+      "whale_tx_count": 13.0,
+      "avg_gas_price_gwei": 20.614
+    },
+    {
+      "block_date": "2026-05-03T00:00:00.000",
+      "watched_segment": "dex",
+      "tx_count": 376,
+      "volume_eth": 24954.8903,
+      "whale_tx_count": 23.0,
+      "avg_gas_price_gwei": 21.81
+    },
+    {
+      "block_date": "2026-05-03T00:00:00.000",
+      "watched_segment": "external",
+      "tx_count": 2119,
+      "volume_eth": 37565.4738,
+      "whale_tx_count": 63.0,
+      "avg_gas_price_gwei": 20.92
+    },
+    {
+      "block_date": "2026-05-03T00:00:00.000",
+      "watched_segment": "nft",
+      "tx_count": 158,
+      "volume_eth": 9612.2373,
+      "whale_tx_count": 6.0,
+      "avg_gas_price_gwei": 20.961
+    },
+    {
+      "block_date": "2026-05-03T00:00:00.000",
+      "watched_segment": "stablecoin",
+      "tx_count": 363,
+      "volume_eth": 20324.3175,
+      "whale_tx_count": 11.0,
+      "avg_gas_price_gwei": 21.525
+    },
+    {
+      "block_date": "2026-05-04T00:00:00.000",
+      "watched_segment": "dex",
+      "tx_count": 300,
+      "volume_eth": 17418.1592,
+      "whale_tx_count": 10.0,
+      "avg_gas_price_gwei": 20.035
+    },
+    {
+      "block_date": "2026-05-04T00:00:00.000",
+      "watched_segment": "external",
+      "tx_count": 1872,
+      "volume_eth": 33583.1617,
+      "whale_tx_count": 59.0,
+      "avg_gas_price_gwei": 21.216
+    },
+    {
+      "block_date": "2026-05-04T00:00:00.000",
+      "watched_segment": "nft",
+      "tx_count": 137,
+      "volume_eth": 7352.4523,
+      "whale_tx_count": 5.0,
+      "avg_gas_price_gwei": 19.642
+    },
+    {
+      "block_date": "2026-05-04T00:00:00.000",
+      "watched_segment": "stablecoin",
+      "tx_count": 309,
+      "volume_eth": 14168.1807,
+      "whale_tx_count": 7.0,
+      "avg_gas_price_gwei": 20.373
+    },
+    {
+      "block_date": "2026-05-05T00:00:00.000",
+      "watched_segment": "dex",
+      "tx_count": 352,
+      "volume_eth": 19532.1042,
+      "whale_tx_count": 11.0,
+      "avg_gas_price_gwei": 21.112
+    },
+    {
+      "block_date": "2026-05-05T00:00:00.000",
+      "watched_segment": "external",
+      "tx_count": 1933,
+      "volume_eth": 35332.108,
+      "whale_tx_count": 64.0,
+      "avg_gas_price_gwei": 21.184
+    },
+    {
+      "block_date": "2026-05-05T00:00:00.000",
+      "watched_segment": "nft",
+      "tx_count": 164,
+      "volume_eth": 8924.8658,
+      "whale_tx_count": 3.0,
+      "avg_gas_price_gwei": 21.588
+    },
+    {
+      "block_date": "2026-05-05T00:00:00.000",
+      "watched_segment": "stablecoin",
+      "tx_count": 358,
+      "volume_eth": 17771.0482,
+      "whale_tx_count": 9.0,
+      "avg_gas_price_gwei": 20.948
+    }
+  ],
+  "counterparties": [
+    {
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "in",
+      "counterparty": "0xc6cf125a91f07dd6b9d749701092b7dd46051988",
+      "tx_count": 2,
+      "volume_eth": 948.4846
+    },
+    {
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0xe7469ca0e06b4facedab175d40c352e535ec08f8",
+      "tx_count": 2,
+      "volume_eth": 947.34
+    },
+    {
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0xbb1b59d0132db31151c9960b8dcf3f5765bb2a0e",
+      "tx_count": 4,
+      "volume_eth": 944.0854
+    },
+    {
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0xcb35442456451ae28e69efbabeb748908f150226",
+      "tx_count": 1,
+      "volume_eth": 887.6223
+    },
+    {
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0x3be522dd436ae73430f791a0ec3d74cb339840d0",
+      "tx_count": 1,
+      "volume_eth": 887.2183
+    },
+    {
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "out",
+      "counterparty": "0xfb8f624ab28146f8630ce00381909369d8761d48",
+      "tx_count": 1,
+      "volume_eth": 882.7695
+    },
+    {
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0x63bc0ceacdb3a130fc98a513b256e3e91b9ed8a8",
+      "tx_count": 2,
+      "volume_eth": 882.2964
+    },
+    {
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "in",
+      "counterparty": "0x47ab46aeee9ca462be5a9e0fab0fa8cfbfe5b6c9",
+      "tx_count": 1,
+      "volume_eth": 878.4194
+    },
+    {
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "out",
+      "counterparty": "0x24b5a5c4f6dba76300c4a745b0a2578c9d90db43",
+      "tx_count": 1,
+      "volume_eth": 875.2084
+    },
+    {
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0x7016e27cc51f38421b2c5d50752bd50ced831ce2",
+      "tx_count": 2,
+      "volume_eth": 872.304
+    },
+    {
+      "watched_label": "USDT Token",
+      "watchlist_direction": "in",
+      "counterparty": "0xd16d150bb4c3e7a35493ecb14cc454fb9af123b4",
+      "tx_count": 1,
+      "volume_eth": 870.0668
+    },
+    {
+      "watched_label": "USDC Token",
+      "watchlist_direction": "out",
+      "counterparty": "0xd424da0982f419cd31d9102fbb432ae95453861e",
+      "tx_count": 1,
+      "volume_eth": 865.6274
+    },
+    {
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0xddae886d27af7bd08d7b8d8ff1564dfb6cf271d9",
+      "tx_count": 1,
+      "volume_eth": 859.3738
+    },
+    {
+      "watched_label": "USDT Token",
+      "watchlist_direction": "out",
+      "counterparty": "0x9f0c0cd917f5cc0010c62b4ab98f7ae4c43d1506",
+      "tx_count": 1,
+      "volume_eth": 847.3407
+    },
+    {
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0x03b15c4152d31331476e94aa95dbdab8c43fa968",
+      "tx_count": 1,
+      "volume_eth": 846.7304
+    },
+    {
+      "watched_label": "USDC Token",
+      "watchlist_direction": "out",
+      "counterparty": "0x03b15c4152d31331476e94aa95dbdab8c43fa968",
+      "tx_count": 1,
+      "volume_eth": 838.4075
+    },
+    {
+      "watched_label": "1inch Router",
+      "watchlist_direction": "in",
+      "counterparty": "0xf82f80b159ba2a6b8c0ea07c282444480e12fbbb",
+      "tx_count": 2,
+      "volume_eth": 820.7185
+    },
+    {
+      "watched_label": "USDT Token",
+      "watchlist_direction": "in",
+      "counterparty": "0xc457e24e3cbbe2b273476e7f9ddc309321cff8c8",
+      "tx_count": 1,
+      "volume_eth": 820.5176
+    },
+    {
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "out",
+      "counterparty": "0x99862d6b5405c444111709cd7b2d2a0c68663def",
+      "tx_count": 2,
+      "volume_eth": 802.475
+    },
+    {
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "in",
+      "counterparty": "0xbdff2b1bb68d60c5ea505b884f0957d71ba8cbaf",
+      "tx_count": 2,
+      "volume_eth": 801.9012
+    }
+  ],
+  "alerts": [
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "out",
+      "counterparty": "0x2cb9287d32f741bda1f347d0784a883fbab41d5f",
+      "tx_hash": "0xac723aaf67949a8dc93f8721033db2d07011bec9e8c4481f011d608334ab0997",
+      "value_eth": 76.8609,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0x4325d66bd12c64716801f8da3eb11b761e61965a",
+      "tx_hash": "0x32c1f9d721e1fd3774ae2fdada5209c01bcb1c982403fc74e8da6dca656eaf74",
+      "value_eth": 61.4747,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "in",
+      "counterparty": "0xe878ad585ca9c34f83cee2810f328a9cb9416bc5",
+      "tx_hash": "0x75de9439524729502d19697cecfa67d314af1bf1b8976499c8667dc69a149ed7",
+      "value_eth": 58.7297,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0x507f006a34eee7e83259de5259b9d958e6826f93",
+      "tx_hash": "0xe6d3f8067928ec6d5b7448ebdd3b04ff7018d41b4b13f41f1686d9ec8cf8692f",
+      "value_eth": 52.0511,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "out",
+      "counterparty": "0xa3818a8221479d54ced81178898bef0447972e9a",
+      "tx_hash": "0xdc5ee00b29822c662d628f6fc729f50acca481e40bc6cf6cedd301df37b7a9d3",
+      "value_eth": 44.5667,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "out",
+      "counterparty": "0x3469cfd55e6aba4bba623a1cb8d4bc5302ddd1dc",
+      "tx_hash": "0x8b921a2fcfd13af0c6640438c0683bba72e5184c467a3f76917e08bb9c0777cc",
+      "value_eth": 39.9915,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "out",
+      "counterparty": "0x873a8688a6c3438d657a06c731186d7f9760944d",
+      "tx_hash": "0xb501ffddc889c66bb0d65407044325cdcf3205870fb786b27f9f6e9912f9401c",
+      "value_eth": 32.1639,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "out",
+      "counterparty": "0xdf99b03ef5b820dc53f40023a54bd9f248872f8c",
+      "tx_hash": "0x856dbf27b5537dab74ca3550dc85e292984d26fdaf28f48d5a14ea89d3b8e705",
+      "value_eth": 2.6277,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0x76e6b433bc5202aa69c797ac3f4cd4e5bccb69ed",
+      "tx_hash": "0x6e69195a46b46c403d09a6579bf1a27799a729d1dee63798074ba763b866a370",
+      "value_eth": 19.9034,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "in",
+      "counterparty": "0xe5a9d142fc5c23e2fbec178d7450a72ffd70833e",
+      "tx_hash": "0x51d220547a7d0149a0681ead677cbf46d675e6ed8144e93aa5780c244c3b99a3",
+      "value_eth": 52.0597,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0x9ea3b4760b7061dca13dcdfc68b12e3f4d7cfb9d",
+      "tx_hash": "0x363e01f7366cce21d628fa066f2112886a8f95c8e938c8dcbd286eb027e1181c",
+      "value_eth": 33.0419,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0x42856f311d36d22c35d07e63298c8e4530a3d3d9",
+      "tx_hash": "0x2e53210f638a415db02cc672ec582684585f0fff7de769484635f7688e8a42f0",
+      "value_eth": 29.4557,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "alert_type": "large_transfer",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0x2f54818714aea58d3014e83e0835e010b18deb3a",
+      "tx_hash": "0xd29adf45f340606423c367392e4f0a3a959a9fed59111e8c56d6a2826d36a589",
+      "value_eth": 482.1981,
+      "reason": "Transfer >= 100.0 ETH involving watchlist address"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0x2b9f01552e071b2071bab74841215e61de3f52d5",
+      "tx_hash": "0xa60a98d9c3f2fb449b257f7bfe226b42f24ff6ad5df5f1cae19775b69f1a18a8",
+      "value_eth": 72.7108,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "out",
+      "counterparty": "0x556e7352a96bd8e7e6c9964ded4d5b4d3752f491",
+      "tx_hash": "0x5b0667b2a89a1cf185a91f23e12995a79a22a089e6268ead8facca343827fdbd",
+      "value_eth": 66.6824,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "out",
+      "counterparty": "0xc692538c1b02f9258e2d99009ec99eab583d15a5",
+      "tx_hash": "0x5458834594ac9e4f26279b19376d9924e61aa8138e01d9e76b7e55daabce1856",
+      "value_eth": 58.1545,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "out",
+      "counterparty": "0x460bc01edc0ec19f3d5dcf770c57a67aca80b35d",
+      "tx_hash": "0xaee79a8c44834a5666f74177f49be6c172719d3ff7d5258ebbba47d3eb58057e",
+      "value_eth": 54.1299,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "out",
+      "counterparty": "0xe878ad585ca9c34f83cee2810f328a9cb9416bc5",
+      "tx_hash": "0x12133eb160f813efe6d03af254214078ea6d852606b125ca3f0c6cfd78bad556",
+      "value_eth": 51.8377,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "out",
+      "counterparty": "0x8a5672c69938004704323f40d6a63a6bebf0345b",
+      "tx_hash": "0xa1f094bc20686331b7fe7ad6b60a53f71e18ead4ecf1806e8bdc6e0d39eb40aa",
+      "value_eth": 37.9611,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "out",
+      "counterparty": "0x846059366fcd00859652c7f0213c2d72b910ed51",
+      "tx_hash": "0xd89e8064f3af5e8f1416e29bbad457940d2eb348ff9be6088ee047e48940b5f2",
+      "value_eth": 37.6992,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "in",
+      "counterparty": "0xef73aae5b5efd13779dadead2a9a81011fe700af",
+      "tx_hash": "0x6234c7658235cc0d8a9138c2def8fa50e5b8d9ce1075431f151eaff6e11b8146",
+      "value_eth": 28.8027,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "in",
+      "counterparty": "0x314230b895f19f6590286518523e6cca1cb79e17",
+      "tx_hash": "0x45e14b10651255762ef8508bf6fee3e7d59cc17b3a148b4c8c628525690b00af",
+      "value_eth": 20.5118,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:00:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "out",
+      "counterparty": "0x7bbb59138c42e24853dc9a214f87a634233d1456",
+      "tx_hash": "0xc3544786d8c486ea1408b6e27d86312861569466b6493172e4cd9c1adf3190d7",
+      "value_eth": 79.5499,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:00:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0x8ff88f91e91a81eb0e6ad2dbb3e010ce99b03e97",
+      "tx_hash": "0x14be95d107b8dcee30d1f9a7b0d8884640d625c7473e68a77c1c3ffb2463584d",
+      "value_eth": 76.0148,
+      "reason": "Non-empty calldata indicates contract interaction"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:00:00.000",
+      "alert_type": "contract_interaction",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "in",
+      "counterparty": "0xd752160647e96443526ba1ab27dbea40aba26ea2",
+      "tx_hash": "0x9421e6e5c55d8b47ba5cb7807db22bf06a7aa6c2b92c1782ba3fdea05f47a161",
+      "value_eth": 63.2939,
+      "reason": "Non-empty calldata indicates contract interaction"
+    }
+  ],
+  "recent_flows": [
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "in",
+      "counterparty": "0x75c23676b5bb82e046b2d2ccfd02729817ee7a15",
+      "value_eth": 78.6468539504,
+      "gas_price_gwei": 20.362450757,
+      "tx_hash": "0x28699bafc67c9412bfcb8df79705f326bae76684ecb684d90298e2d2c2869367"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "out",
+      "counterparty": "0x2cb9287d32f741bda1f347d0784a883fbab41d5f",
+      "value_eth": 76.8609398029,
+      "gas_price_gwei": 23.074820056,
+      "tx_hash": "0xac723aaf67949a8dc93f8721033db2d07011bec9e8c4481f011d608334ab0997"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0xb39414225bec20bdf7726b63512f2d6f72f20954",
+      "value_eth": 76.2523220696,
+      "gas_price_gwei": 23.492992873,
+      "tx_hash": "0xdb9376cc3ee3c3c4c7f26ffe3ddbe32f7fa8142408d79604390651296cefd79b"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0xdca931d3bebe6466492aaeb0b86cdc7956f7da72",
+      "value_eth": 75.3073918627,
+      "gas_price_gwei": 22.809868053,
+      "tx_hash": "0xe5527eefeb66f1475ba41d10a2ae25ea9913a28fc174b2b9cd022bc3bf0ffeb7"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "out",
+      "counterparty": "0xfb33a04c69eb7bec5bdc54dc2eaf7e9eaa838b48",
+      "value_eth": 65.7437703059,
+      "gas_price_gwei": 17.963969609,
+      "tx_hash": "0x5875169f71c09bd199b826129df15d0adf4e10152903b6c49246d42348eb17bf"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0x280399b46cc8c6acc4cefb4a43453e770860c759",
+      "value_eth": 63.8270387024,
+      "gas_price_gwei": 19.587130102,
+      "tx_hash": "0x823da05d7f971c0d98a696afed018eb1ff779e5800297abef7700d82ba7263f0"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0x4325d66bd12c64716801f8da3eb11b761e61965a",
+      "value_eth": 61.4747120798,
+      "gas_price_gwei": 24.179904645,
+      "tx_hash": "0x32c1f9d721e1fd3774ae2fdada5209c01bcb1c982403fc74e8da6dca656eaf74"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "in",
+      "counterparty": "0xe878ad585ca9c34f83cee2810f328a9cb9416bc5",
+      "value_eth": 58.7296883187,
+      "gas_price_gwei": 22.665680762,
+      "tx_hash": "0x75de9439524729502d19697cecfa67d314af1bf1b8976499c8667dc69a149ed7"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0x507f006a34eee7e83259de5259b9d958e6826f93",
+      "value_eth": 52.051125907,
+      "gas_price_gwei": 28.217160716,
+      "tx_hash": "0xe6d3f8067928ec6d5b7448ebdd3b04ff7018d41b4b13f41f1686d9ec8cf8692f"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "out",
+      "counterparty": "0xa3818a8221479d54ced81178898bef0447972e9a",
+      "value_eth": 44.5666586811,
+      "gas_price_gwei": 9.232736856,
+      "tx_hash": "0xdc5ee00b29822c662d628f6fc729f50acca481e40bc6cf6cedd301df37b7a9d3"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "in",
+      "counterparty": "0xc6d5f02ee4faf45608e16cd7eb99ea21919e481f",
+      "value_eth": 42.9438825707,
+      "gas_price_gwei": 12.442671247,
+      "tx_hash": "0xa873d0b691942dc37b83bcfa1daf70d7c2d62537dbdbf502561e8b509094299b"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "out",
+      "counterparty": "0x3469cfd55e6aba4bba623a1cb8d4bc5302ddd1dc",
+      "value_eth": 39.9915006183,
+      "gas_price_gwei": 6.284123216,
+      "tx_hash": "0x8b921a2fcfd13af0c6640438c0683bba72e5184c467a3f76917e08bb9c0777cc"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "in",
+      "counterparty": "0xa8bcf1c2e1c742b2fdd9bdda4ddb04adf8a0e296",
+      "value_eth": 33.054231209,
+      "gas_price_gwei": 25.498979717,
+      "tx_hash": "0x9b246ec14b63993ce1cca3c78b44b62e97d50b808939f634943e9b56048ba632"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "out",
+      "counterparty": "0x873a8688a6c3438d657a06c731186d7f9760944d",
+      "value_eth": 32.1638532205,
+      "gas_price_gwei": 10.820807185,
+      "tx_hash": "0xb501ffddc889c66bb0d65407044325cdcf3205870fb786b27f9f6e9912f9401c"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "in",
+      "counterparty": "0xcf747fcae4254d3e9095e54414cdefc4884f6850",
+      "value_eth": 30.8589020083,
+      "gas_price_gwei": 14.66711591,
+      "tx_hash": "0x3556c95a9d0f268bbcadea4f8e00ec025b730ccc02773bb51accf680750c1224"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "in",
+      "counterparty": "0xde3425a2504eff967260ff7d58d48c304d523abe",
+      "value_eth": 26.3453713558,
+      "gas_price_gwei": 6.873945146,
+      "tx_hash": "0x3da3fec129c2816531c4aecbc78f017221ce3425b0a36a73514a0d4f47b227d3"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0x76e6b433bc5202aa69c797ac3f4cd4e5bccb69ed",
+      "value_eth": 18.7344301207,
+      "gas_price_gwei": 14.025414213,
+      "tx_hash": "0x95775823cbf32ab60f9f52cb462cb3bc39941240f24065eeed5631fd7454a5ce"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "out",
+      "counterparty": "0xa99af7040c76bd04eb4bc5269f76b87643b8d5e7",
+      "value_eth": 17.8408290277,
+      "gas_price_gwei": 11.398381181,
+      "tx_hash": "0x5d0de48b9fb527fbc601884037b0259ab3b40cb3957c6650a88cbb939f05d709"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "in",
+      "counterparty": "0x307737d42624fa3c9e7e954ea22e2db4884a435f",
+      "value_eth": 14.1933919502,
+      "gas_price_gwei": 16.294955523,
+      "tx_hash": "0xcc9e0c57e852c73290776e7c5375babebf62c29a914334b28e91ab37c451f551"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0xa7063edcccfc2bef047e3ce3104b0bb14edb03ad",
+      "value_eth": 12.8234416793,
+      "gas_price_gwei": 15.431160489,
+      "tx_hash": "0x38a7391c2aac70425a1ca9952edf39213231ce9a495047862e5f52cdd0bc748e"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0xfc145105009da75f2685376a78cd49debf7b68fb",
+      "value_eth": 8.9211499453,
+      "gas_price_gwei": 20.991805976,
+      "tx_hash": "0x16f59e0f685bb1918a60f9f26ffd590d1a0acabf4ccf5abd39e99e8d7450048f"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:30:00.000",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "out",
+      "counterparty": "0xdf99b03ef5b820dc53f40023a54bd9f248872f8c",
+      "value_eth": 2.6276775401,
+      "gas_price_gwei": 17.218475225,
+      "tx_hash": "0x856dbf27b5537dab74ca3550dc85e292984d26fdaf28f48d5a14ea89d3b8e705"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "out",
+      "counterparty": "0x009b8ef271060edb656aed39d8d25b4e26a8fc05",
+      "value_eth": 65.9804018286,
+      "gas_price_gwei": 15.727060934,
+      "tx_hash": "0x23f4ed75a5faa760d24016c5df0ebeb58ae5fe4cfa4ae117ba8351898bd404ee"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "out",
+      "counterparty": "0x34d3aef05bc7e623eaf5122d2379cd13e9933632",
+      "value_eth": 1.283748679,
+      "gas_price_gwei": 12.633628024,
+      "tx_hash": "0xac4d5c3564a776a0d7d8312ee8999efca68df92e6fe5068f95078b613c826d97"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "in",
+      "counterparty": "0x93578b5bfd62dd58975147c748c45c2636277d97",
+      "value_eth": 67.740752184,
+      "gas_price_gwei": 22.945322557,
+      "tx_hash": "0xa0b8f7bcb7460607113c7917999b49061d98abc94c48684930812b4027d33bf6"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0x2f54818714aea58d3014e83e0835e010b18deb3a",
+      "value_eth": 482.1981036032,
+      "gas_price_gwei": 21.14718237,
+      "tx_hash": "0xd29adf45f340606423c367392e4f0a3a959a9fed59111e8c56d6a2826d36a589"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "in",
+      "counterparty": "0x6baa646c5801f8816441d368750af204309cfc1e",
+      "value_eth": 61.6544112799,
+      "gas_price_gwei": 18.13325652,
+      "tx_hash": "0xe7d3f6391b905a83565f8b43c084c230f50c0bc9db0b29ce0803bbf9e0145cb9"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "in",
+      "counterparty": "0xe5a9d142fc5c23e2fbec178d7450a72ffd70833e",
+      "value_eth": 52.0596910042,
+      "gas_price_gwei": 23.631093607,
+      "tx_hash": "0x51d220547a7d0149a0681ead677cbf46d675e6ed8144e93aa5780c244c3b99a3"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0x09509324b80c0df17c9c614232f286090116e8f9",
+      "value_eth": 37.5927376648,
+      "gas_price_gwei": 25.641258519,
+      "tx_hash": "0x07d90c88d1f244d895ea84be6ef354fe8a152e2a1e60370b0b2b224a035bf9f3"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "in",
+      "counterparty": "0xb853b0ee817d863513b71350ec54c2bd65b8b5d9",
+      "value_eth": 37.5864647789,
+      "gas_price_gwei": 20.495379471,
+      "tx_hash": "0xa9ced413eeaed7734d54e005b17b365c2681dda4aaa5c1b50f5b59597fba43e0"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "out",
+      "counterparty": "0x39dc1fc3587375e875ac5e2489b48a7c66453db9",
+      "value_eth": 34.7378650782,
+      "gas_price_gwei": 21.906652214,
+      "tx_hash": "0xdb4f867739290749e396e805f2b83c2c41cbfae64b603c48fdd44af673af5b08"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0x9ea3b4760b7061dca13dcdfc68b12e3f4d7cfb9d",
+      "value_eth": 33.0419391412,
+      "gas_price_gwei": 17.629988553,
+      "tx_hash": "0x363e01f7366cce21d628fa066f2112886a8f95c8e938c8dcbd286eb027e1181c"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0x42856f311d36d22c35d07e63298c8e4530a3d3d9",
+      "value_eth": 29.4557479531,
+      "gas_price_gwei": 25.221220503,
+      "tx_hash": "0x2e53210f638a415db02cc672ec582684585f0fff7de769484635f7688e8a42f0"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "out",
+      "counterparty": "0x2db6561804477a171189a35ad6f27be1785941b9",
+      "value_eth": 27.8771422149,
+      "gas_price_gwei": 18.303900109,
+      "tx_hash": "0xabb093486be769574ab1ab0a0742d07a406ed7af873f5dfa394d99d0889afe63"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0xe5e18a6267773418eec5826f6dc8061386db2f95",
+      "value_eth": 20.4876041925,
+      "gas_price_gwei": 14.734119475,
+      "tx_hash": "0x146b68fe279e3e8804d00b6d74b079188c2f17411c1372dfb38816ad0ef48d60"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0x76e6b433bc5202aa69c797ac3f4cd4e5bccb69ed",
+      "value_eth": 19.9034087224,
+      "gas_price_gwei": 22.021216024,
+      "tx_hash": "0x6e69195a46b46c403d09a6579bf1a27799a729d1dee63798074ba763b866a370"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0x21feeeae0fb7245133ca7378278b1dc088fca635",
+      "value_eth": 9.7770262337,
+      "gas_price_gwei": 26.453932015,
+      "tx_hash": "0x5ae3d5f004fec1cc81498abf28df7b39a9773ad443e1417b110445ea1fd5b8e0"
+    },
+    {
+      "block_timestamp": "2026-05-05T23:00:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0x14c8791407c4909e054fce7ac02db7aa91f8ff9b",
+      "value_eth": 71.4581269212,
+      "gas_price_gwei": 13.620475095,
+      "tx_hash": "0xa5aa2d5b436e3e46b4dcc9852fa8b7b3238c5f1e79762451074b8b8e2b81429b"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "out",
+      "counterparty": "0x6a8da5e83235c3e2712de67bcdb9cec1984d7b7c",
+      "value_eth": 76.9715862716,
+      "gas_price_gwei": 31.502160763,
+      "tx_hash": "0x46fb93e71c3607c336037814b4a79dd55f05ffe6af79c2d6bf8de11aab67ecfa"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "out",
+      "counterparty": "0xa201da801ff08e90b5f35cc15cebe0fd2a107dbe",
+      "value_eth": 73.5841714082,
+      "gas_price_gwei": 30.031343749,
+      "tx_hash": "0x80ce332b4eb17074c2c390e6c95c5731ed1d857e166493dcfae6158493fd2a82"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0x2b9f01552e071b2071bab74841215e61de3f52d5",
+      "value_eth": 72.7107694291,
+      "gas_price_gwei": 20.409867214,
+      "tx_hash": "0xa60a98d9c3f2fb449b257f7bfe226b42f24ff6ad5df5f1cae19775b69f1a18a8"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0xddae886d27af7bd08d7b8d8ff1564dfb6cf271d9",
+      "value_eth": 66.6862568648,
+      "gas_price_gwei": 27.790657122,
+      "tx_hash": "0xa46220ace2f81590a5de5eef8172391fbf77645f4ab52a2613eaad7e3d419009"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "out",
+      "counterparty": "0x556e7352a96bd8e7e6c9964ded4d5b4d3752f491",
+      "value_eth": 66.6824231465,
+      "gas_price_gwei": 18.553150085,
+      "tx_hash": "0x5b0667b2a89a1cf185a91f23e12995a79a22a089e6268ead8facca343827fdbd"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "0x Exchange Proxy",
+      "watchlist_direction": "in",
+      "counterparty": "0xb5e722d2b99021d54904a85d64604d8a259dc716",
+      "value_eth": 65.4286420609,
+      "gas_price_gwei": 20.070234595,
+      "tx_hash": "0x47f178a63496c779fb768a323ee2b06faf1d31fba6d40f99fcffd09dcb9ec3a8"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "out",
+      "counterparty": "0x460bc01edc0ec19f3d5dcf770c57a67aca80b35d",
+      "value_eth": 61.4249965156,
+      "gas_price_gwei": 13.810817709,
+      "tx_hash": "0xedcf47403ad6842e5c72e51c7d8882824b592e27542a31571dadd0baf3542694"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "USDT Token",
+      "watchlist_direction": "out",
+      "counterparty": "0xd32b2b01b87c2852158ea546e78013e9830dd93a",
+      "value_eth": 58.3359495981,
+      "gas_price_gwei": 23.387397606,
+      "tx_hash": "0x7c945e364142599725bc3771f3b9f638fdfe40d8fd92647592eb4dc6d420d2fb"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "out",
+      "counterparty": "0xc692538c1b02f9258e2d99009ec99eab583d15a5",
+      "value_eth": 58.1544824202,
+      "gas_price_gwei": 23.037711035,
+      "tx_hash": "0x5458834594ac9e4f26279b19376d9924e61aa8138e01d9e76b7e55daabce1856"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "OpenSea Seaport",
+      "watchlist_direction": "out",
+      "counterparty": "0x460bc01edc0ec19f3d5dcf770c57a67aca80b35d",
+      "value_eth": 54.1299152222,
+      "gas_price_gwei": 23.297861987,
+      "tx_hash": "0xaee79a8c44834a5666f74177f49be6c172719d3ff7d5258ebbba47d3eb58057e"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "USDC Token",
+      "watchlist_direction": "in",
+      "counterparty": "0x148c945cf93941df050c67ebb2c8ff12d00ef81d",
+      "value_eth": 53.9532251784,
+      "gas_price_gwei": 19.236890078,
+      "tx_hash": "0xf20d448c31b7a4d67d038e8acaa1d465d3f65762557db866451b8c2f2c879463"
+    },
+    {
+      "block_timestamp": "2026-05-05T22:30:00.000",
+      "watched_label": "1inch Router",
+      "watchlist_direction": "out",
+      "counterparty": "0x42856f311d36d22c35d07e63298c8e4530a3d3d9",
+      "value_eth": 53.8119911401,
+      "gas_price_gwei": 15.77059838,
+      "tx_hash": "0x2121ae8eac2e5a5de933c1ba238691572ca3c0442cb8870b956d209ba2492d20"
+    }
+  ]
+}
