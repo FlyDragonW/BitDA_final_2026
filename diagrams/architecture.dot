@@ -1,0 +1,46 @@
+digraph ChainPulse {
+  graph [rankdir=LR, bgcolor="transparent", pad=0.3, nodesep=0.6, ranksep=0.8];
+  node [shape=box, style="rounded,filled", color="#dce3e8", fillcolor="#ffffff", fontname="Helvetica", fontsize=11, margin="0.12,0.08"];
+  edge [color="#66737d", arrowsize=0.8, fontname="Helvetica", fontsize=10];
+
+  subgraph cluster_sources {
+    label="Data Sources";
+    color="#dce3e8";
+    "Self-hosted Ethereum node\nErigon/Reth JSON-RPC" [fillcolor="#eaf5f1"];
+    "Watchlist config\ncontracts and wallets" [fillcolor="#eaf5f1"];
+  }
+
+  subgraph cluster_pipeline {
+    label="Pipeline";
+    color="#dce3e8";
+    "Ingestion workers\nblock and tx fetch" [fillcolor="#f7fbfd"];
+    "Kafka topics\nraw_blocks, tx_events" [fillcolor="#f7fbfd"];
+    "Spark/Flink jobs\nnormalize, enrich, aggregate" [fillcolor="#f7fbfd"];
+  }
+
+  subgraph cluster_storage {
+    label="Storage";
+    color="#dce3e8";
+    "Object storage\nraw JSONL archive" [fillcolor="#fff8f2"];
+    "ClickHouse/DuckDB\nOLAP marts" [fillcolor="#fff8f2"];
+  }
+
+  subgraph cluster_delivery {
+    label="Delivery";
+    color="#dce3e8";
+    "Dashboard\nStreamlit/static" [fillcolor="#fff7f7"];
+    "API\nalerts and embeds" [fillcolor="#fff7f7"];
+    "Customer reports\nweekly CSV/PDF" [fillcolor="#fff7f7"];
+  }
+
+  "Self-hosted Ethereum node\nErigon/Reth JSON-RPC" -> "Ingestion workers\nblock and tx fetch";
+  "Watchlist config\ncontracts and wallets" -> "Spark/Flink jobs\nnormalize, enrich, aggregate";
+  "Ingestion workers\nblock and tx fetch" -> "Kafka topics\nraw_blocks, tx_events";
+  "Kafka topics\nraw_blocks, tx_events" -> "Object storage\nraw JSONL archive";
+  "Kafka topics\nraw_blocks, tx_events" -> "Spark/Flink jobs\nnormalize, enrich, aggregate";
+  "Spark/Flink jobs\nnormalize, enrich, aggregate" -> "ClickHouse/DuckDB\nOLAP marts";
+  "ClickHouse/DuckDB\nOLAP marts" -> "Dashboard\nStreamlit/static";
+  "ClickHouse/DuckDB\nOLAP marts" -> "API\nalerts and embeds";
+  "ClickHouse/DuckDB\nOLAP marts" -> "Customer reports\nweekly CSV/PDF";
+}
+

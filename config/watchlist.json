@@ -1,0 +1,31 @@
+{
+  "network": "ethereum-mainnet",
+  "addresses": [
+    {
+      "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "label": "USDC Token",
+      "segment": "stablecoin"
+    },
+    {
+      "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "label": "USDT Token",
+      "segment": "stablecoin"
+    },
+    {
+      "address": "0x1111111254eeb25477b68fb85ed929f73a960582",
+      "label": "1inch Router",
+      "segment": "dex"
+    },
+    {
+      "address": "0xdef1c0ded9bec7f1a1670819833240f027b25eff",
+      "label": "0x Exchange Proxy",
+      "segment": "dex"
+    },
+    {
+      "address": "0x00000000006c3852cbef3e08e8df289169ede581",
+      "label": "OpenSea Seaport",
+      "segment": "nft"
+    }
+  ]
+}
+

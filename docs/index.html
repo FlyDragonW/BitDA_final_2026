@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ChainPulse Dashboard</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ChainPulse</p>
+        <h1>On-chain flow intelligence</h1>
+      </div>
+      <div class="status">
+        <span class="dot"></span>
+        Ethereum sample warehouse
+      </div>
+    </header>
+
+    <main>
+      <section class="metrics" aria-label="Key metrics">
+        <article class="metric">
+          <span>Transactions</span>
+          <strong id="transactions">0</strong>
+        </article>
+        <article class="metric">
+          <span>Watchlist Flow</span>
+          <strong id="watchlistVolume">0 ETH</strong>
+        </article>
+        <article class="metric">
+          <span>Counterparties</span>
+          <strong id="counterparties">0</strong>
+        </article>
+        <article class="metric">
+          <span>Avg Gas</span>
+          <strong id="avgGas">0 gwei</strong>
+        </article>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="panel panel-wide">
+          <div class="panel-head">
+            <h2>Daily Volume by Segment</h2>
+            <span id="volumeTotal">0 ETH total</span>
+          </div>
+          <canvas id="volumeChart" height="260"></canvas>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <h2>Signal Queue</h2>
+            <span id="alertCount">0 alerts</span>
+          </div>
+          <ol id="alerts" class="alerts"></ol>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head">
+            <h2>Top Counterparties</h2>
+            <span>by ETH flow</span>
+          </div>
+          <div id="counterpartyBars" class="bars"></div>
+        </article>
+
+        <article class="panel panel-wide">
+          <div class="panel-head">
+            <h2>Recent Watchlist Flows</h2>
+            <span id="flowCount">0 rows</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Time</th>
+                  <th>Label</th>
+                  <th>Direction</th>
+                  <th>Counterparty</th>
+                  <th>Value</th>
+                  <th>Gas</th>
+                </tr>
+              </thead>
+              <tbody id="flows"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>
+

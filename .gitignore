@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/
+*.egg-info/
+data/processed/*.duckdb
+data/processed/*.duckdb.wal
+data/raw/*.jsonl
+reports/*.pdf
+!reports/student_id.pdf
