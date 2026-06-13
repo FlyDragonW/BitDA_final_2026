@@ -111,7 +111,7 @@ The static dashboard is deployable as plain files. The immediate live demo uses
 RawGitHack to serve the public GitHub repository:
 
 ```text
-https://raw.githack.com/FlyDragonW/BitDA_final_2026/main/docs/index.html
+https://raw.githack.com/FlyDragonW/BDA_final_2026/main/docs/index.html
 ```
 
 GitHub Pages can also serve the same `docs/` directory if repository Pages is

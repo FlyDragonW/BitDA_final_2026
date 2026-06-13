@@ -1,12 +1,12 @@
 ---
 title: "ChainPulse: Monetizing On-Chain Data for Web3 Growth Teams"
-author: "Student ID: student_id"
+author: "Student ID: b13902083"
 date: "Spring 2026 - Big Data Systems"
 ---
 
-GitHub repository: <https://github.com/FlyDragonW/BitDA_final_2026>
+GitHub repository: <https://github.com/FlyDragonW/BDA_final_2026>
 
-Live demo: <https://raw.githack.com/FlyDragonW/BitDA_final_2026/main/docs/index.html>
+Live demo: <https://raw.githack.com/FlyDragonW/BDA_final_2026/main/docs/index.html>
 
 \newpage
 
@@ -275,7 +275,7 @@ ClickHouse marts.
 The static dashboard in `docs/` is deployed through RawGitHack, which serves the
 public GitHub repository without requiring a running server. The live URL is:
 
-<https://raw.githack.com/FlyDragonW/BitDA_final_2026/main/docs/index.html>
+<https://raw.githack.com/FlyDragonW/BDA_final_2026/main/docs/index.html>
 
 The deployed version is intentionally a static dashboard backed by a generated
 JSON payload. That makes it reliable for grading and demonstrates the delivery

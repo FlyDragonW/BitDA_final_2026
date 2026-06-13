@@ -8,4 +8,4 @@ data/processed/*.duckdb
 data/processed/*.duckdb.wal
 data/raw/*.jsonl
 reports/*.pdf
-!reports/student_id.pdf
+!reports/b13902083.pdf
